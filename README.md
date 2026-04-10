@@ -1,4 +1,4 @@
-# Tableau_Projects_by_Saif_Hashmi
+# Tableau_HR_Analytics_Projects_by_Saif_Hashmi
 This HR dashboard built in Tableau provides key insights into employee count, attrition rate, and demographics. It highlights department-wise attrition, age distribution, job satisfaction, and education trends, helping HR teams make data-driven decisions and improve retention strategies.
 This HR analytics dashboard built using Tableau provides a comprehensive overview of workforce trends, employee attrition, and organizational insights to support data-driven decision-making. The dashboard is designed with a clean and visually engaging layout, enabling HR professionals and business leaders to quickly interpret key metrics.
 
